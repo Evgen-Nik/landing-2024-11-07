@@ -1,0 +1,31 @@
+.text {
+    color: var(--white, #ffffff);
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 25.6px;
+    &_big {
+        font-size: 22px;
+        line-height: 30.8px;
+        letter-spacing: 0.7px;
+    }
+    &_medium {
+        font-size: 20px;
+        line-height: 28px;
+        letter-spacing: 0.7px;
+    }
+    &_fw500 {
+        font-weight: 500;
+    }
+    &_center {
+        text-align: center;
+    }
+    &_mt10 {
+        margin-top: 10px;
+    }
+    &_mt15 {
+        margin-top: 15px;
+    }
+    &_mt20 {
+        margin-top: 20px;
+    }
+}

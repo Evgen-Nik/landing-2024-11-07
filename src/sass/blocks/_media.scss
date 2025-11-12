@@ -1,0 +1,478 @@
+@media (max-width: 1248px) {
+    .container {
+        max-width: 960px;
+    }
+    .main__img {
+        width: 70%;
+    }
+    .text {
+        font-size: 13px;
+        line-height: 18.2px;
+        &_big {
+            font-size: 18px;
+            line-height: 25.2px;
+            letter-spacing: 0.6px;
+        }
+        &_medium {
+            font-size: 18px;
+            line-height: 25.2px;
+            letter-spacing: 0.6px;
+        }
+    }
+    .promo {
+        &__buttons {
+            margin-top: 100px;
+        }
+        &__button {
+            width: 300px;
+            height: 80px;
+            border-radius: 40px;
+        }
+        &__icon {
+            margin: 0 20px;
+            width: 30px;
+            height: 30px;
+        }
+        &__dot {
+            display: none;
+        }
+    }
+    .arrow {
+        width: 60px;
+    }
+    .descr {
+        &__item {
+            align-items: start;
+        }
+        &__img {
+            width: 321px;
+        }
+    }
+    .about {
+        &__item {
+            padding: 30px 131px 30px 30px;
+            &_right {
+                padding-right: 87px;
+            }
+        }
+        &__coins {
+            &_1 {
+                width: 80%;
+                bottom: -72px;
+                left: -30px;
+            }
+            &_2 {
+                width: 80%;
+                top: 0px;
+                right: -120px;
+            }
+        }
+    }
+    .welcome {
+        &__wrapper {
+            grid-template: auto / repeat(3, 306.6px);
+        }
+        &__item {
+            padding: 20px;
+        }
+        &__number {
+            width: 120px;
+            height: 120px;
+        }
+        &__dot {
+            display: none;
+        }
+        &__money {
+            &_coin {
+                top: 45px;
+                right: 270px;
+            }
+        }
+    }
+    .payment {
+        padding: 40px;
+        background-position: 70%;
+    }
+    .games {
+        &__dot {
+            display: none;
+        }
+    }
+}
+
+@media (max-width: 992px) {
+    .container {
+        max-width: 720px;
+    }
+    .title {
+        &_h1 {
+            font-size: 43.3px;
+            line-height: 60.6px;
+            letter-spacing: 1px;
+        }
+        &_h2 {
+            font-size: 37.4px;
+            line-height: 34px;
+        }
+    }
+    .button {
+        &__header {
+            padding: 6px 40px;
+        }
+    }
+    .menu {
+        margin-left: 0;
+    }
+    .main__img {
+        width: 80%;
+    }
+    .promo {
+        &__titles {
+            max-width: 50%;
+        }
+        &__button {
+            width: 220px;
+            height: 50px;
+            border-radius: 25px;
+            padding: 3px;
+            font-size: 15px;
+            line-height: 21px;
+        }
+        &__icon {
+            margin: 0 10px;
+            width: 25px;
+            height: 25px;
+        }
+        &__dot {
+            display: none;
+        }
+        &__money {
+            display: none;
+        }
+    }
+    .arrow {
+        width: 40px;
+        height: 40px;
+    }
+    .about {
+        &__item {
+            padding: 30px;
+            min-height: 255px;
+        }
+        &__coins {
+            &_1 {
+                bottom: -53px;
+                left: -30px;
+            }
+            &_2 {
+                top: 10px;
+                right: -60px;
+            }
+        }
+    }
+    .welcome {
+        &__wrapper {
+            display: flex;
+            flex-direction: column;
+        }
+        &__item {
+            &_2, &_3 {
+                position: relative;
+                &:before {
+                    position: absolute;
+                    top: -20px;
+                    left: 50%;
+                    transform: translateX(-50%);
+                    width: 5px;
+                    height: 20px;
+                }
+            }
+        }
+        &__number {
+            width: 100px;
+            height: 100px;
+            border: 8px solid var(--grey_2, #283547);
+        }
+        &__dot {
+            display: none;
+        }
+        &__money {
+            &_coin {
+                top: 325px;
+                right: -20px;
+            }
+        }
+    }
+    .payment {
+        background-position: 100% 100%;
+        background-size: auto;
+        &__wrapper {
+            grid-template: 56px / repeat(auto-fill, 145px);
+            grid-auto-rows: 56px;
+        }
+        &__dot {
+            display: none;
+        }
+        &__money {
+            &_coin {
+                top: -40px;
+                left: unset;
+                right: 50px;
+            }
+        }
+    }
+    .games {
+        &__item {
+            height: unset;
+            padding-bottom: 32px;
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .container {
+        max-width: 540px;
+    }
+    .button {
+        max-width: 165px;
+        height: 31px;
+        font-size: 15px;
+        line-height: 15px;
+        border-radius: 15px;
+        padding:6px 15px;
+        &__header {
+            font-size: 14px;
+            line-height: 15px;
+            padding: 6px 40px;
+            border-radius: 6px;
+        }
+    }
+    .title {
+        &_h1 {
+            text-align: center;
+        }
+    }
+    .text {
+        &_big {
+            text-align: center;
+            font-weight: 500;
+            font-size: 12px;
+            line-height: 16.8px;
+            letter-spacing: 0.4px;
+        }
+    }
+    .header {
+        position: static;
+        top: auto;
+        left: auto;
+        transform: none;
+        margin-top: 10px;
+        &__wrapper {
+            background: none;
+            height: 50px;
+            padding: 0;
+            border-radius: unset;
+        }
+        &__logo {
+            width: 96px;
+        }
+    }
+    .menu {
+        position: fixed;
+        z-index: 10;
+        top: 0;
+        left: -100%;
+        width: 50%;
+        height: 100vh;
+        padding: 15px;
+        background-color: rgba(0,0,0, .9);
+        transition: 0.5s all;
+        &__list {
+            flex-direction: column;
+        }
+        &__item {
+            height: unset;
+            padding: 20px 10px;
+        }
+        &__link {
+            &:after {
+                left: 10%;
+                bottom: -10px;
+            }
+            &:before {
+                left: 10%;
+                bottom: -10px;
+            }
+            &:hover {
+                &:after,&:before {
+                    width: 60%;
+                    left: 0;
+                }
+            }
+        }
+        &.active{
+            left: 0;
+        }
+    }
+    .burger {
+        display: block;
+        margin-top: 3px;
+        margin-right: 15px;
+        transition: 0.5s all;
+        cursor: pointer;
+    }
+    .main__img {
+        top: 30px;
+        width: 100%;
+    }
+    .promo {
+        margin-top: 25px;
+        &__wrapper {
+            display: flex;
+            flex-direction: column;
+        }
+        &__titles {
+            margin-top: 0px;
+            max-width: 100%;
+        }
+        &__buttons {
+            margin-top: 253px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        &__button {
+            width: 100%;
+        }
+        &__icon {
+            margin: 0 20px;
+        }
+    }
+    .descr {
+        margin-top: 70px;
+        gap: 20px;
+        &__item {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 15px;
+            gap: 15px;
+            border-radius: 15px;
+        }
+        &__wrapper {
+            &_left {
+                order: 2;
+            }
+        }
+        &__img {
+            width: 100%;
+            &_left {
+                order: 1;
+            }
+        }
+        &__dot {
+            display: none;
+        }
+        &__money {
+            display: none;
+        }
+        &__cube {
+            display: none;
+        }
+    }
+    .about {
+        margin-top: 90px;
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+    }
+    .welcome {
+        margin-top: 90px;
+        &__money {
+            &_coin {
+                width: 71px;
+                top: 345px;
+            }
+        }
+    }
+    .payment {
+        margin-top: 90px;
+    }
+    .games {
+        margin-top: 90px;
+        margin-bottom: 45px;
+        // grid-template-rows: auto;
+        // grid-auto-rows: auto;
+    }
+}
+
+@media (max-width: 576px) {
+    .container {
+        max-width: 100%;
+        padding: 0 10px;
+    }
+    .menu {
+        width: 80%;
+    }
+    .main__img {
+        top: 82px;
+        width: 130%;
+        left: 45%;
+        transform: translateX(-50%);
+    }
+    .promo {
+        &__buttons {
+            margin-top: 253px;
+        }
+    }
+    .about {
+        &__item {
+            padding: 20px;
+            &_left {
+                background-position: 70%;
+            }
+        }
+        &__content {
+            padding-bottom: 58px;
+        }
+        &__coins {
+            &_1 {
+                width: 234px;
+                bottom: unset;
+                top: 277px;
+                left: -19px;
+            }
+            &_2 {
+                width: 261px;
+                top: 13px;
+                right: -55px;
+            }
+        }
+    }
+    .welcome {
+        margin-top: 90px;
+        &__number {
+            width: 75px;
+            height: 75px;
+            font-size: 31px;
+            margin-bottom: 15px;
+        }
+        &__money {
+            &_coin {
+                top: 460px;
+                right: -10px;
+            }
+        }
+    }
+    .payment {
+        padding: 15px;
+        &__wrapper {
+            justify-content: center;
+        }
+    }
+    .games {
+        &:before {
+            background: radial-gradient(60% 80% at 50% 50%, rgba(1, 198, 44, 0.5) 0%, rgba(1, 198, 44, 0) 65%);
+        }
+    }
+}

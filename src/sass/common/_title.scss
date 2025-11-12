@@ -1,0 +1,23 @@
+.title {
+    display: block;
+    color: var(--white, #ffffff);
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 400;
+    &_h1 {
+        font-size: 74px;
+        line-height: 86px;
+        letter-spacing: 1px;
+        // letter-spacing: 0.015em;
+    }
+    &_h2 {
+        font-size: 40px;
+        line-height: 56px;
+    }
+    &_h4{
+        font-family: 'Montserrat';
+        font-size: 18px;
+        font-weight: 600;
+        line-height: 25.2px;
+        letter-spacing: 0.015em;
+    }
+}

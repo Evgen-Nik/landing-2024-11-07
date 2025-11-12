@@ -1,0 +1,56 @@
+.descr {
+    position: relative;
+    margin-top: 110px;
+    display: flex;
+    flex-direction: column;
+    gap: 47px;
+    &__item {
+        background: rgba(29, 38, 53, 0.5);
+        display: flex;
+        justify-content: space-between;
+        padding: 30px;
+        gap: 30px;
+        border-radius: 30px;
+    }
+    &__img {
+        width: 555px;
+        height: auto;
+        object-fit: contain;
+    }
+    &__wrapper {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        padding-bottom: 10px;
+        gap: 15px;
+        &_left {
+            max-width: 682px;
+        }
+    }
+    &__dot {
+        position: absolute;
+        z-index: -1;
+        &_1 {
+            top: 345px;
+            left: -65px;
+        }
+    }
+    &__money {
+        position: absolute;
+        z-index: -1;
+        &_coin {
+            top: 187px;
+            right: -67px;
+        }
+        &_banknote {
+            left: -95px;
+            bottom: 415px;
+        }
+    }
+    &__cube {
+        position: absolute;
+        z-index: -1;
+        right: -75px;
+        bottom: 265px;
+    }
+}
